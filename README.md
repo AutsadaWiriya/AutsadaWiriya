@@ -1,123 +1,103 @@
-# 🧠 <BOOTING: `AutsadaWiriya.exe`> - SYSTEM ONLINE 🚀
+```text
+┌────────────────────────────────────────────────────────────────────┐
+│ ● ● ●   autsada@top:~ — whoami                   ● SYSTEM_ENGINEER │
+└────────────────────────────────────────────────────────────────────┘
+```
 
 ```bash
 $ whoami
+Autsada Wiriya (@AutsadaWiriya)
 
-AutsadaWiriya
-```
-
-```bash
-$ init --introduce
-
-> 👋 Hello World!  
-> I'm **Autsada Wiriya**, known online as **AutsadaWiriya**.  
-> I’m passionate about building scalable systems and aesthetic interfaces.  
-
-> 🧠 Interests Include:  
->   - 🎨 Frontend Architect  
->   - 🔧 Backend Engineer  
->   - 💬 AI Explorer (ChatGPT, Claude, Gemini)  
->   - 🛡️ Cybersecurity & CTF Enthusiast  
-```
-
-```bash
-$ status --sysinfo
-
-🖥️ SYSTEM: Active  
-🌐 ORIGIN: Thailand  
-🧬 DNA: Code. Create. Collaborate.  
->  Full Stack | Security  
+$ cat ./profile.conf
+ROLE      = System Engineer
+ORIGIN    = Thailand (CPE31 | CMU65)
+FOCUS     = Infrastructure, Multi-Cloud, Cybersecurity & Full-Stack
+PORTFOLIO = https://autsaa.top
+STATUS    = ONLINE
 ```
 
 ---
 
-### 🌐 CONNECTIONS ACTIVE:
+### `>> PINNED_CERTIFICATIONS`
 
 ```bash
-$ connect --socials
+$ ./vault.sh --pinned
+[01] Multi-Cloud Red Team Analyst (MCRTA)          :: CyberWarfare Labs
+[02] Certified Multi-Cloud Blue Team Analyst (MCBTA) :: CyberWarfare Labs
+[03] Google AI Professional Certificate            :: Google
+[++] 1st Place Northern Region (Open)              :: Thailand Cyber Top Talent 2026
 ```
 
-- 📷 Instagram: [@autsaa_](https://www.instagram.com/autsaa_)  
-- 🖥️ GitHub: [AutsadaWiriya](https://github.com/AutsadaWiriya)  
-- ✍️ Blog: [autsaa.top](https://autsaa.top)
+> View full vault & writeups at **[autsaa.top](https://autsaa.top/certifications)**
 
 ---
 
-### 🧰 TOOLCHAIN LOADED:
+### `>> ARSENAL`
 
 ```bash
-$ tools --devstack
-
-Languages:  
-> HTML | CSS | JavaScript | Python | C++  
-
-Frontend:  
-> React | Next.js | TailwindCSS | Bootstrap | MUI | daisyUI | shadcn/ui  
-
-Backend / DB:  
-> MongoDB | PostgreSQL | Prisma | Dizzle  
-
-AI Tools:  
-> ChatGPT | Claude | Gemini  
-
-IDE & Editor Tools:  
-> VSCode | CursorAI  
-
-Cybersecurity Toolkit:  
-> Kali Linux | Wireshark | dnSpy | JADX | Cutter | OWASP ZAP | Nmap | Burp Suite  
+$ ./arsenal.sh --list
+[LANGUAGES]   HTML | CSS | JavaScript | TypeScript | Python | C++
+[FRONTEND]    React | Next.js | Astro | Tailwind CSS | shadcn/ui
+[BACKEND/DB]  PostgreSQL | MongoDB | Supabase | Prisma | Drizzle
+[INFRA/CLOUD] AWS | Azure | GCP | Cloudflare | GitLab | Docker | Linux
+[SECURITY]    Kali Linux | Burp Suite | OWASP ZAP | Wireshark | Nmap | JADX | dnSpy | Cutter
+[AI TOOLS]    Claude | Gemini | ChatGPT | Cursor
 ```
 
 <p align="left">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white"/>
-  <img src="https://img.shields.io/badge/daisyUI-FF69B4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/shadcn/ui-111827?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Dizzle-121212?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ChatGPT-10a37f?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-101010?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CursorAI-000000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white"/>
-  <img src="https://img.shields.io/badge/dnSpy-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JADX-4B4B4B?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Cutter-5F5F5F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ZAP-FAFAFA?style=for-the-badge&logo=owasp&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF5722?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&logo=typescript&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/JavaScript-1e293b?style=flat-square&logo=javascript&logoColor=f7df1e" />
+  <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/C++-1e293b?style=flat-square&logo=cplusplus&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/React-1e293b?style=flat-square&logo=react&logoColor=61dafb" />
+  <img src="https://img.shields.io/badge/Next.js-1e293b?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Astro-1e293b?style=flat-square&logo=astro&logoColor=ff5d01" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1e293b?style=flat-square&logo=tailwindcss&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&logo=postgresql&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/MongoDB-1e293b?style=flat-square&logo=mongodb&logoColor=47a248" />
+  <img src="https://img.shields.io/badge/Supabase-1e293b?style=flat-square&logo=supabase&logoColor=3ecf8e" />
+  <img src="https://img.shields.io/badge/Prisma-1e293b?style=flat-square&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle-1e293b?style=flat-square&logo=drizzle&logoColor=c5f74f" />
+  <img src="https://img.shields.io/badge/Cloudflare-1e293b?style=flat-square&logo=cloudflare&logoColor=f38020" />
+  <img src="https://img.shields.io/badge/GitLab-1e293b?style=flat-square&logo=gitlab&logoColor=fc6d26" />
+  <img src="https://img.shields.io/badge/Kali_Linux-1e293b?style=flat-square&logo=kalilinux&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Burp_Suite-1e293b?style=flat-square&logo=burpsuite&logoColor=ff6633" />
+  <img src="https://img.shields.io/badge/Wireshark-1e293b?style=flat-square&logo=wireshark&logoColor=38bdf8" />
 </p>
 
 ---
 
-### 💬 MOTTO:
+### `>> CONNECTIONS`
 
 ```bash
-$ motto
-
-"Dream in code. Live in flow. Evolve every keystroke."
+$ ./connect.sh --socials
 ```
 
-```bash
-$ exit
-
-> Logging out...  
-> Stay creative, stay connected. 🧠  
-```
+<p align="left">
+  <a href="https://autsaa.top">
+    <img src="https://img.shields.io/badge/PORTFOLIO-autsaa.top-0ea5e9?style=flat-square&logo=safari&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/autsada-wiriya">
+    <img src="https://img.shields.io/badge/LINKEDIN-autsada--wiriya-1e293b?style=flat-square&logo=linkedin&logoColor=38bdf8" />
+  </a>
+  <a href="https://github.com/AutsadaWiriya">
+    <img src="https://img.shields.io/badge/GITHUB-AutsadaWiriya-1e293b?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/autsaa_">
+    <img src="https://img.shields.io/badge/INSTAGRAM-@autsaa__-1e293b?style=flat-square&logo=instagram&logoColor=e4405f" />
+  </a>
+  <a href="mailto:autsadawiriya@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-autsadawiriya@gmail.com-1e293b?style=flat-square&logo=gmail&logoColor=ea4335" />
+  </a>
+</p>
 
 ---
 
+```bash
+$ exit
+> Dream in code. Build resilient systems.
+```
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AutsadaWiriya&style=for-the-badge&color=blueviolet" />
+  <img src="https://komarev.com/ghpvc/?username=AutsadaWiriya&style=flat-square&color=0ea5e9&label=VISITS" />
 </p>
