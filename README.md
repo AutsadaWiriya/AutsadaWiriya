@@ -1,6 +1,6 @@
 ```text
 ┌────────────────────────────────────────────────────────────────────┐
-│ ● ● ●   autsada@top:~ — whoami                   ● SYSTEM_ENGINEER │
+│ ● ● ●   autsada@autsaa.com:~ — whoami                   ● SYSTEM_ENGINEER │
 └────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -12,7 +12,7 @@ $ cat ./profile.conf
 ROLE      = System Engineer
 ORIGIN    = Thailand (CPE31 | CMU65)
 FOCUS     = Infrastructure, Multi-Cloud, Cybersecurity & Full-Stack
-PORTFOLIO = https://autsaa.top
+PORTFOLIO = https://autsaa.com
 STATUS    = ONLINE
 ```
 
@@ -22,13 +22,13 @@ STATUS    = ONLINE
 
 ```bash
 $ ./vault.sh --pinned
-[01] Multi-Cloud Red Team Analyst (MCRTA)          :: CyberWarfare Labs
-[02] Certified Multi-Cloud Blue Team Analyst (MCBTA) :: CyberWarfare Labs
-[03] Google AI Professional Certificate            :: Google
+[01] Multi-Cloud Red Team Analyst (MCRTA)
+[02] Certified Multi-Cloud Blue Team Analyst (MCBTA)
+[03] Google AI Professional Certificate
 [++] 1st Place Northern Region (Open)              :: Thailand Cyber Top Talent 2026
 ```
 
-> View full vault & writeups at **[autsaa.top](https://autsaa.top/certifications)**
+> View full vault & writeups at **[autsaa.com](https://autsaa.com/certifications)**
 
 ---
 
@@ -74,8 +74,8 @@ $ ./connect.sh --socials
 ```
 
 <p align="left">
-  <a href="https://autsaa.top">
-    <img src="https://img.shields.io/badge/PORTFOLIO-autsaa.top-0ea5e9?style=flat-square&logo=safari&logoColor=white" />
+  <a href="https://autsaa.com">
+    <img src="https://img.shields.io/badge/PORTFOLIO-autsaa.com-0ea5e9?style=flat-square&logo=safari&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/autsada-wiriya">
     <img src="https://img.shields.io/badge/LINKEDIN-autsada--wiriya-1e293b?style=flat-square&logo=linkedin&logoColor=38bdf8" />
